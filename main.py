@@ -5,7 +5,7 @@ import hashlib
 import shutil
 import struct
 
-ARTWORK = "artwork.jpg"
+ARTWORK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "artwork.jpg")
 MAX_SIZE = 1048576
 EXPECTED_WIDTH = 1024
 EXPECTED_HEIGHT = 1024
